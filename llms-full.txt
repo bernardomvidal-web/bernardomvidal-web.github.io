@@ -121,6 +121,72 @@ Brandão da Veiga, A. (2007). Acesso à Informação da Administração Pública
 
 Fernandes, D. M. (2015). O princípio da transparência administrativa: mito ou realidade? Revista da Ordem dos Advogados (Ano 75). Lisboa: Ordem dos Advogados.
 
+### Modernizar, mas q.b.
+
+*2022-12-09* — https://bernardomvidal-web.github.io/opiniao/2022-12-modernizar-mas-qb/
+
+Um registo automóvel pedido em linha, com assinatura digital, que a conservatória não aceita. O formalismo desligado da substância torna o procedimento num fim em si mesmo.
+
+Hoje variamos um pouco o tema e o estilo, com menos reflexão política e mais desabafo de cidadão. Recentemente comprei uma mota a um primo. Como grande adepto de soluções digitais na administração pública, fui ao portal Automóvel Online e, munido do meu leitor de cartões, Cartão de Cidadão e pin perdido numa carta numa qualquer gaveta, submeti o pedido. Anexei um documento assinado digitalmente por mim e pelo vendedor (pensava eu, mas já lá vamos), paguei os emolumentos e aguardei.
+
+Para minha surpresa o primeiro contacto veio do meu primo. Tinham-lhe ligado de uma conservatória a dizer que o pedido tinha sido mal instruído e que podia desistir do mesmo, recebendo assim uma fracção do valor já pago. Estranho, até porque tinha sido eu a submeter o pedido. Esperei mais uns dias e recebi um email da conservatória a informar que os «pedidos de registo submetidos online por quem não tem competência para a conferência de documentos electrónicos, têm de ser assinados electronicamente por ambas as partes intervenientes no acto» e ainda que na «situação em causa, ambos deveriam assinar electronicamente o pedido». Afinal o vendedor tinha imprimido o documento que lhe enviei, assinado à mão e devolvido.
+
+Pareceu-me razoável, contudo, fazendo uso de alguma experiência no assunto e acreditando no conhecimento da legislação da colega funcionária, respondi enviando agora o documento correctamente assinado. Recebi o primeiro telefonema. Apesar da Portaria que regula a promoção online de actos de registo de veículos dizer claramente que a conservatória deve efectuar diligências tendo em vista o suprimento de eventuais deficiências do pedido de registo, a colega entendia que o registo não poderia ser promovido dado o documento não ter sido submetido corretamente na plataforma, só podendo ser feito por advogado ou solicitador. Primeiro erro, a menção a estas categorias profissionais só se justifica porque podem submeter documentos assinados à mão, por terem a capacidade para os autenticar. Já os documentos assinados digitalmente são, por natureza, autenticados.
+
+Esta saga teve muitos outros desenvolvimentos, mas para o que interessa fica o total alheamento entre a forma e a substância. A lógica destes procedimentos prende-se com a necessidade da administração garantir que um determinado facto sujeito a registo aconteceu e foi tornado público. A conservatória tem, neste momento, um documento validamente assinado, tendo ainda falado pessoalmente com ambos os intervenientes por telefone que lhe confirmaram a veracidade dos factos, não lhe bastando.
+
+Esta perda de noção do que é essencial e do que é acessório é uma das marcas da nossa administração pública e, também, da nossa justiça. O excessivo formalismo, desligado de verdadeira importância substantiva torna o processo num fim em si mesmo, quando deveria ser apenas um meio. Torna cidadãos em máquinas de produzir documentos e respeitar formalidades, ao invés de facilitar a vida de cada um de nós na relação com os representantes da comunidade.
+
+Por melhores intenções que tenham os decisores políticos, por melhores leis que façam – e há bastantes a regular o tema da modernização – parece que, enquanto classe, não nos conseguimos desligar dos vícios da administração ditatorial, pesada, ensimesmada e ineficiente. Falta-nos cultura cívica, vontade de servir os nossos concidadãos e de facilitar a vida a quem já tem tantos problemas no seu dia-a-dia.
+
+### Assessorizar
+
+*2022-11-28* — https://bernardomvidal-web.github.io/opiniao/2022-11-assessorizar/
+
+O problema não está nos gabinetes dos membros do Governo, que têm regras e custos conhecidos. Está nas nomeações em substituição para cargos dirigentes e nos contratos de assessoria do poder local.
+
+Causou alguma polémica a nomeação de um jovem de 21 anos para o cargo de adjunto no gabinete da Ministra da Presidência. Seja pelo ordenado elevado (3732,76€ brutos), pela inexistente experiência profissional ou pela comparação com ordenados consideravelmente mais baixos praticados na Administração Pública, é perfeitamente natural que a nomeação cause polémica.
+
+Mas não devia. A regulação da composição dos gabinetes dos membros do governo é feita pelo Decreto-Lei n.º 11/2012, de 20 de Janeiro. Aí está tabelado o vencimento do chefe do gabinete, dos adjuntos, técnicos especialistas, secretários pessoais, pessoal de apoio técnico-administrativo e motoristas. O artigo 4.º estabelece os limites à contratação de membros do gabinete:
+
+> 1 - Para os gabinetes dos ministros podem ser designados até cinco adjuntos e quatro secretários pessoais. 2 - Para os gabinetes dos secretários de Estado podem ser designados até três adjuntos e dois secretários pessoais. 3 - Para os gabinetes dos subsecretários de Estado podem ser designados um adjunto e um secretário pessoal.
+
+Dentro das limitações orçamentais, podem ainda ser contratados técnicos especialistas, podendo o seu salário ser suportado parcialmente pelo serviço de origem, se recrutados dos quadros da Administração Pública. Os valores totais dos custos destes gabinetes rondam os 60/70 milhões de euros por ano, dependendo do tamanho do governo.
+
+Este Decreto-Lei estabelece ainda que «os membros dos gabinetes são livremente designados e exonerados por despacho do membro do Governo respectivo», sendo esta a única limitação à escolha do membro do gabinete. Ou seja, a escolha depende simplesmente da vontade do membro do governo, o salário é tabelado e os gastos totais são perfeitamente aceitáveis.
+
+Este regime tem algumas falhas, ao não estabelecer qualquer diferença fundamental entre adjuntos e técnicos especialistas ou ao tabelar ordenados para posições que podem ser substancialmente diferentes. Não é, ainda assim, nestes gabinetes que se causam prejuízos relevantes para a ética, a boa governança ou o próprio Estado.
+
+A partidarização da Administração Pública, do Estado em sentido lato, já não é aquela ideia que em tempos existia de só se poder aceder à profissão com um cartão partidário na mão. É algo bastante mais perverso, disseminado e prejudicial, acontecendo dois grandes eixos.
+
+O primeiro é a tendência crescente para a nomeação em regime de substituição para todo e qualquer lugar de chefia na administração pública, de meros cargos de chefia intermédia a cargos de direcção de topo. Esta tendência é generalizada, tendo sido muito noticiada aquando da nomeação de um assessor profissional para o cargo de Diretor-Geral da Segurança Social. Este regime falseia o recrutamento posterior para os cargos, na medida em que confere uma enorme vantagem ao incumbente, conforme confirmou Damasceno Dias, Presidente da CRESAP – Comissão de Recrutamento de Altos Dirigentes da Administração Pública – nas audições públicas aquando da sua nomeação.
+
+O segundo eixo é o dos contratos vários de assessoria, consultoria ou mera prestação de serviços assinados pelos órgãos de poder local e que mais não são do que formas de empregar quadros políticos sem concurso, escrutínio ou sequer necessidade efectiva. São muitos os casos noticiados, sendo o mais conhecido o da família César, mas muitos mais apenas são noticiados quando os beneficiários se vêem envolvidos num outro escândalo, como foi o caso dos serviços de consultoria entre a Câmara Municipal de Lisboa e Miguel Alves.
+
+Ambos estes comportamentos, para além de corroerem a estabilidade da Administração Pública e de dilapidarem fundos públicos, servem para sustentar as máquinas partidárias, muitas vezes dos jovens que constituem as suas jotas e que, quando acedem a lugares de poder, replicam estes comportamentos. As cumplicidades geradas nestes processos, na sua maioria legais, são um dos elementos essenciais a futuros actos de tráfico de influência e até mesmo de corrupção. Actos esses que surgem da noção de impunidade e, até, de falta de consciência da ilicitude dos mesmos.
+
+Fala-se muito, e também o farei num próximo artigo, da necessidade de modernização administrativa e de uma maior eficiência do Estado, mas seja o que for que façamos para o melhorar não podemos ignorar as falhas múltiplas causadas pela interferência político-partidária. Sem as resolvermos, nada mudará.
+
+### Da Empatia
+
+*2022-10-22* — https://bernardomvidal-web.github.io/opiniao/2022-10-da-empatia/
+
+A divisão entre esquerda e direita pela igualdade ou pela liberdade é uma armadilha. Sem empatia por quem não cabe nas suas categorias, a esquerda não chega a quem diz representar.
+
+A tradição dita que a cisão ideológica no eixo esquerda-direita aconteça na importância que se dá à igualdade ou à liberdade enquanto grande denominador na tomada de opções políticas. A esquerda privilegia a igualdade colectiva, condicionando a liberdade individual; ao passo que a direita eleva a liberdade individual a lei suprema, vendo a desigualdade como uma consequência inevitável do conflito entre as várias liberdades.
+
+Utilizar estes conceitos é uma armadilha em que temos caído recorrentemente. É fácil diabolizar a esquerda por impor uma igualdade artificial, tanto como é fácil recriminar a direita por ignorar as desigualdades intrínsecas que condicionam o verdadeiro exercício da liberdade. Manter a discussão política nestes termos satisfaz apenas os puristas, na medida em que exclui todos os que não pensem como eles; e os oportunistas, mais interessados em retirar proveitos políticos desta divisão.
+
+A verdade é que somos todos produto dos nossos meios, colocando maior ou menor ênfase no que nos envolve e mais nos afecta. Daí defendermos consistentemente o que conhecemos, as nossas pessoas, o nosso clã, a nossa casta, a nossa classe. Pensar para além do nosso mundo é um exercício complexo e que envolve a activação de um outro filtro, cada vez mais em desuso: a empatia.
+
+A maioria das definições de empatia classifica-a como a capacidade de nos colocarmos no lugar do outro, de sentirmos aquilo que nos é alheio. Há, como é normal, definições mais complexas que partem da área da Psicologia, mas esta será a mais natural e intuitiva. É esta capacidade de expandirmos o nosso leque de preocupações para abarcar não só aquilo que nos diz (e aos nossos) directamente respeito que importa explorar.
+
+A empatia permite-nos não só pensar políticas públicas levando em consideração quem vem de contextos mais pobres, racializados, de imigração, de infortúnio pessoal, o que é já uma das consequências da visão igualitária da sociedade; mas também, todos aqueles que vêem na liberdade o caminho para a elevação da sua condição económica, quem lutou dentro de um sistema que não os favorece para construir algo seu que vê ameaçado, quem cresceu em contextos de necessidade sem que se enquadre numa das categorias apoiadas tradicionalmente pela esquerda.
+
+A desvalorização da empatia enquanto instrumento político é o que tem, desde sempre, afastado a esquerda daqueles que ambiciona representar. Desde a falhada «Ida ao Povo» dos socialistas agrários russos do século XIX, à Reforma Agrária nacional de 1975, à absoluta incompreensão das elites de esquerda para com os resultados do Brexit ou a eleição de Trump, tudo exemplos da incapacidade da esquerda em se ligar realmente com a entidade mitológica Povo que diz sempre defender. A direita tampouco o faz, só que a verdade é que não é sua ambição mais do que a manutenção do status quo. Tem, por isso, a tarefa facilitada na medida em que a ligação com todos nós já se encontra, por definição, estabelecida. A esquerda, se ambiciona realmente transformar a sociedade, tem forçosamente de compreender estas dinâmicas, tão presentes no dia a dia da população.
+
+Temos, assim, de tornar a empatia numa arma. Largar a visão da elite, da vanguarda intelectual que mostra o caminho e, sem ser excessivamente tolerante para com o anti-intelectualismo tradicional do status quo, começar por compreender o que move realmente os nossos concidadãos. Sem compreender o respeito pela autoridade, a valorização da propriedade individual, o orgulho na elevação económica e social, a honra no reconhecimento pelo poder e o apego à tradição, pouco teremos a fazer do que representar franjas da população, presos nesta armadilha epistemológica que só nos prejudica.
+
 ## Posições
 
 ### Três perguntas difíceis ao fim do primeiro ano
